@@ -9,10 +9,10 @@ const menuItems = [
     label: "Reading",
     path: "reading",
   },
-  {
+  /* {
     label: "Craft",
     path: "craft",
-  },
+  }, */
   {
     label: "Speaking",
     path: "speaking",
