@@ -1,9 +1,12 @@
 ---
 - year: 2026
   books:
-  - title: Royal Assassin
+  - title: Assassin’s Quest
     author: Robin Hobb
     reading: true
+  - title: Royal Assassin
+    author: Robin Hobb
+    thoughts: Doesn’t suffer at all from “middle book” lag
   - title: Assassin’s Apprentice
     author: Robin Hobb
     thoughts: Sucked me right in
