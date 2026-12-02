@@ -1,9 +1,12 @@
 ---
 - year: 2026
   books:
-  - title: Assassin’s Quest
+  - title: Ship of Magic
     author: Robin Hobb
     reading: true
+  - title: Assassin’s Quest
+    author: Robin Hobb
+    thoughts: Ahh I needed a good complete series like this
   - title: Royal Assassin
     author: Robin Hobb
     thoughts: Doesn’t suffer at all from “middle book” lag
