@@ -1,6 +1,9 @@
 ---
 - year: 2026
   books:
+  - title: A Trade of Blood
+    author: Robert Jackson Bennett
+    reading: true
   - title: Ship of Magic
     author: Robin Hobb
     reading: true
