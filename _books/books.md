@@ -1,12 +1,12 @@
 ---
 - year: 2026
   books:
-  - title: A Trade of Blood
-    author: Robert Jackson Bennett
-    reading: true
   - title: Ship of Magic
     author: Robin Hobb
     reading: true
+  - title: A Trade of Blood
+    author: Robert Jackson Bennett
+    thoughts: Always satisfying, super weird
   - title: Assassin’s Quest
     author: Robin Hobb
     thoughts: Ahh I needed a good complete series like this
