@@ -1,9 +1,12 @@
 ---
 - year: 2026
   books:
-  - title: Ship of Magic
+  - title: The Mad Ship
     author: Robin Hobb
     reading: true
+  - title: Ship of Magic
+    author: Robin Hobb
+    thoughts: Absolutely nothing like the Assassin’s Apprentice
   - title: A Trade of Blood
     author: Robert Jackson Bennett
     thoughts: Always satisfying, super weird
