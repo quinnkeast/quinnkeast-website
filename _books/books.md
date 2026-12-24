@@ -1,6 +1,9 @@
 ---
 - year: 2026
   books:
+  - title: The Authoritians
+    author: Bob Altemeyer
+    reading: true
   - title: The Mad Ship
     author: Robin Hobb
     reading: true
