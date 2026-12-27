@@ -1,9 +1,12 @@
 ---
 - year: 2026
   books:
+  - title: The Shadow of What Was Lost
+    author: James Islington
+    reading: true
   - title: The Authoritians
     author: Bob Altemeyer
-    reading: true
+    thoughts: Woof
   - title: The Mad Ship
     author: Robin Hobb
     reading: true
