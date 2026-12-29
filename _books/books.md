@@ -1,6 +1,9 @@
 ---
 - year: 2026
   books:
+  - title: "End Times Fascism: And the Fight for the Living World"
+    author: Naomi Klein & Astra Taylor
+    reading: true
   - title: The Shadow of What Was Lost
     author: James Islington
     reading: true
