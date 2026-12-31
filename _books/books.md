@@ -1,18 +1,21 @@
 ---
 - year: 2026
   books:
+  - title: Ship of Destiny
+    author: Robin Hobb
+    reading: true
   - title: "End Times Fascism: And the Fight for the Living World"
     author: Naomi Klein & Astra Taylor
     reading: true
   - title: The Shadow of What Was Lost
     author: James Islington
-    reading: true
+    thoughts: So far I prefer his later series
   - title: The Authoritians
     author: Bob Altemeyer
     thoughts: Woof
   - title: The Mad Ship
     author: Robin Hobb
-    reading: true
+    thoughts: Setting up for some intense character growth
   - title: Ship of Magic
     author: Robin Hobb
     thoughts: Absolutely nothing like the Assassin’s Apprentice
